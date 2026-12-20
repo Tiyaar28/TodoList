@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body {
+
+    font-family: "Poppins", sans-serif;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f1f5f9;
+
+    box-sizing: border-box;
+    margin: 0;
+    min-height: 100vh;
+}
+
+#todo-container {
+    background-color: white;
+    width: 400px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+#todo-form {
+    display: flex;
+    gap: 8px
+}
+
+#todo-input {
+    padding: 10px;
+    border-radius: 8px;
+    outline: none;
+    border: 1px solid #cbd5e1;
+    flex: 1;
+    font-size: 15px;
+
+}
+
+#todo-input:focus {
+    border-color: #2563eb;
+
+}
+
+#todo-btn {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 18px;
+}
+
+#todo-list {
+    list-style: none;
+    margin-bottom: 25px;
+
+}
+
+#todo-list li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px;
+    background: #f8fafc;
+    border-radius: 8px;
+
+}
+
+#todo-list li span {
+    flex: 1;
+    overflow-wrap: anywhere;
+
+
+}
+
+
+.completed {
+    text-decoration: line-through;
+    color: #94a3b8;
+
+}
+
+#todo-list button:not(.delete) {
+    background-color: #16a34a;
+    ;
+}
+
+.delete {
+    background-color: #dc2626;
+}
+
+#todo-list button {
+    padding: 7px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+}
